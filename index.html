@@ -8,6 +8,15 @@
 <meta name="robots" content="noindex">
 <meta property="og:title" content="PATA | Proteção, Amparo e Tratamento Animal">
 <meta property="og:description" content="Entidade estudantil da EEL-USP que cuida de cães e gatos abandonados em Lorena. Conheça os animais para adoção, os projetos e como ajudar.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://pata-eel.github.io/">
+<meta property="og:image" content="https://pata-eel.github.io/compartilhar.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cachorro de pelo claro ao lado da frase: todo animal merece um lar seguro">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="icone.png">
 <link rel="apple-touch-icon" href="icone.png">
 <script src="config.js"></script>
@@ -123,9 +132,9 @@ header img{width:56px;height:56px}
 .filtros{display:flex;flex-wrap:wrap;gap:8px}.filtros button{min-height:46px;padding:0 18px;border:2px solid var(--marinho);border-radius:99px;background:none;color:inherit;font:500 16px Figtree,sans-serif;cursor:pointer}.filtros [aria-pressed=true]{background:var(--marinho);color:#fff}
 #lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:32px 24px}
 #lista article{transition:transform .25s}#lista article:nth-child(odd):hover{transform:rotate(-1.5deg)}#lista article:nth-child(even):hover{transform:rotate(1.5deg)}
-#lista .moldura{position:relative}#lista .foto{aspect-ratio:1/.92;overflow:hidden;position:relative;display:grid;place-items:end center}
+#lista .moldura{position:relative}#lista .sem{background:#fbe3c5;position:absolute;inset:0;display:grid;place-items:center;font:700 22px/1.2 Grandstander,sans-serif;color:var(--marinho)}#lista .foto{aspect-ratio:1/.92;overflow:hidden;position:relative;display:grid;place-items:end center}
 #lista .foto svg{width:78%;height:92%}#lista .foto img{width:100%;height:100%;object-fit:cover}
-.etiqueta{position:absolute;left:-6px;top:12px;background:var(--amarelo);border-radius:12px 18px 10px 16px;padding:6px 14px 4px;font:24px/1 'Gochi Hand',cursive;transform:rotate(-5deg)}.etiqueta[data-s='Adotado']{background:var(--azul);color:#fff}.etiqueta[data-s='Lar temporário']{background:var(--rosa)}.etiqueta[data-s='Reservado']{background:var(--marinho);color:#fff}
+.etiqueta{position:absolute;left:-6px;top:12px;background:var(--amarelo);border-radius:12px 18px 10px 16px;padding:6px 14px 4px;font:24px/1 'Gochi Hand',cursive;transform:rotate(-5deg)}.etiqueta[data-s='Adotado']{background:var(--azul);color:#fff}.fatos{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;padding:0}.fatos li{background:#fbe3c5;border-radius:12px 14px 11px 15px;padding:4px 11px;font-size:15px;font-weight:600}.fatos .ok::before{content:'✓ ';color:var(--azul);font-weight:800}.fatos .pede{background:var(--rosa)}#lista .convivio{margin-top:8px;font-size:16px}.etiqueta[data-s='Reservado']{background:var(--marinho);color:#fff}
 #lista h3{margin:16px 0 2px}#lista a{display:inline-block;padding:10px 0;font-weight:700;color:var(--azul)}
 </style>
 <section class="faixa" id="animais">
@@ -250,21 +259,36 @@ header img{width:56px;height:56px}
 </main>
 
 <main id="paginaEventos" hidden>
-<style>
-#datas{background:var(--rosa);min-height:calc(100vh - 70px)}.cama{position:relative}.gatinho{position:absolute;right:8px;bottom:-17px;translate:0 6.4%;width:min(138px,38%);aspect-ratio:180/134;padding:0;border:0;background:none;cursor:pointer;z-index:2;-webkit-tap-highlight-color:transparent}.gatinho .soneca{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.gatinho canvas{position:absolute;left:66.14%;top:12.63%;width:64.57%;height:105.26%;pointer-events:none}.gatinho .tapa{position:absolute;left:82.7%;top:32.4%;width:55.6%;aspect-ratio:1;background:url(arte/mao-carinho.webp) 0 0/700% 100%;opacity:0;pointer-events:none}.gatinho .bate{position:absolute;left:101%;top:2%;width:30%;rotate:-38deg;overflow:visible;opacity:0;pointer-events:none}.soneca .corpo{transform-origin:400px 466px;animation:respira 3.6s ease-in-out infinite}.soneca .cabeca{transform-origin:200px 445px;animation:cochila 3.6s .2s ease-in-out infinite}@keyframes respira{0%,100%{transform:none}44%,54%{transform:scale(1.018,1.055)}}@keyframes cochila{0%,100%{transform:none}44%,54%{transform:translateY(-5px) rotate(-.8deg)}}.soneca .z{transform:translate(calc(110px + var(--i)*62px),calc(150px - var(--i)*105px)) scale(calc(.8 + var(--i)*.25));animation:zz 10.8s calc(var(--i)*-3.6s) linear infinite}.soneca .z image{animation:flutua 2.6s ease-in-out infinite alternate}@keyframes zz{0%{opacity:0;transform:translate(112px,185px) scale(.5)}8%{opacity:1}38%{opacity:1}60%,100%{opacity:0;transform:translate(236px,-115px) scale(1.5)}}@keyframes flutua{from{transform:translateX(-18px) rotate(-7deg)}to{transform:translateX(18px) rotate(7deg)}}@media(max-width:820px){.cama{margin-top:88px}.gatinho{width:min(122px,38%);bottom:-15px}}#datas{padding-bottom:230px}@media(min-width:821px){#datas .intro{max-width:min(62ch,calc(100% - 200px))}}#datas .intro{font-size:20px;margin-top:16px}#datas .agenda{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start;margin-top:32px}
+<style>.gatinho{position:absolute;right:8px;bottom:-17px;translate:0 6.4%;width:min(138px,38%);aspect-ratio:180/134;padding:0;border:0;background:none;cursor:pointer;z-index:2;-webkit-tap-highlight-color:transparent}.gatinho .soneca{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.gatinho canvas{position:absolute;left:66.14%;top:12.63%;width:64.57%;height:105.26%;pointer-events:none}.gatinho .tapa{position:absolute;left:82.7%;top:32.4%;width:55.6%;aspect-ratio:1;background:url(arte/mao-carinho.webp) 0 0/700% 100%;opacity:0;pointer-events:none}.gatinho .bate{position:absolute;left:101%;top:2%;width:30%;rotate:-38deg;overflow:visible;opacity:0;pointer-events:none}.soneca .corpo{transform-origin:400px 466px;animation:respira 3.6s ease-in-out infinite}.soneca .cabeca{transform-origin:200px 445px;animation:cochila 3.6s .2s ease-in-out infinite}@keyframes respira{0%,100%{transform:none}44%,54%{transform:scale(1.018,1.055)}}@keyframes cochila{0%,100%{transform:none}44%,54%{transform:translateY(-5px) rotate(-.8deg)}}.soneca .z{transform:translate(calc(110px + var(--i)*62px),calc(150px - var(--i)*105px)) scale(calc(.8 + var(--i)*.25));animation:zz 10.8s calc(var(--i)*-3.6s) linear infinite}.soneca .z image{animation:flutua 2.6s ease-in-out infinite alternate}@keyframes zz{0%{opacity:0;transform:translate(112px,185px) scale(.5)}8%{opacity:1}38%{opacity:1}60%,100%{opacity:0;transform:translate(236px,-115px) scale(1.5)}}@keyframes flutua{from{transform:translateX(-18px) rotate(-7deg)}to{transform:translateX(18px) rotate(7deg)}}@media(max-width:820px){.cama{margin-top:88px}.gatinho{width:min(122px,38%);bottom:-15px}}
 #cal{background:#fff;border-radius:34px 28px 38px 26px/28px 36px 26px 34px;padding:clamp(14px,2.4vw,28px)}#cal .mes{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}#cal .mes h3{font-size:27px}#cal .mes button{width:46px;height:46px;border:2px solid var(--marinho);border-radius:50%;background:none;color:inherit;font:700 20px/1 Figtree,sans-serif;cursor:pointer}
 #dias{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}#dias b{font-size:14px;font-weight:700;color:var(--azul);padding:6px 0}
 #dias>span,#dias button{aspect-ratio:1;display:grid;place-items:center;font:500 17px Figtree,sans-serif;border-radius:14px;color:inherit;padding:0}
 #dias .hoje{box-shadow:inset 0 0 0 2px var(--azul)}#dias button{position:relative;border:0;background:var(--rosa);cursor:pointer}#dias button svg{width:82%;height:82%;transform:rotate(-10deg)}#dias button i{position:absolute;left:5px;top:3px;font:700 14px/1.2 Figtree,sans-serif;background:#fff;border-radius:8px;padding:1px 5px}
 #dias button[aria-pressed=true]{background:var(--marinho)}#dias .passou{opacity:.45}
-#proximos{list-style:none;margin:16px 0 0;padding:0}#proximos li{display:grid;grid-template-columns:74px minmax(0,1fr);gap:18px;padding:16px 0;border-top:2px solid #19355926}#proximos .dia{font:800 34px/1 Grandstander,sans-serif;text-align:center}#proximos .dia small{display:block;font:700 15px Figtree,sans-serif;margin-top:4px}#proximos p{font-size:16px}#proximos a{display:inline-block;padding:8px 0;font-weight:700}
-@media(min-width:821px){#cal{position:sticky;top:92px}}
-@media(max-width:820px){#datas .agenda{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){#cal .mes h3{font-size:21px}#dias button svg{width:96%;height:96%}#dias button i{left:auto;top:auto;right:-3px;bottom:-4px;font-size:13px;padding:0 4px}}
+
+.festa{background:var(--coral);color:#fff;min-height:min(560px,70vh);display:flex;align-items:center;padding-bottom:120px!important}.festa .fala{width:min(100%,560px);position:relative;z-index:1}.festa .fala p{font-size:24px;line-height:1.45;font-weight:500;margin-top:18px}.festa .botao{margin-top:28px;background:var(--marinho)}
+.festa .entra{position:absolute;right:0;bottom:0;width:min(47vw,760px);height:auto}
+.cama{position:relative;border-bottom:2px solid #19355926;padding-bottom:16px}
+#proximos{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:40px 32px}#proximos .bloco{display:flex;align-items:center;justify-content:center;gap:26px}#proximos .bloco img{width:104px}
+.dia{font:800 62px/.9 Grandstander,sans-serif;text-align:center;padding-top:8px}.dia small{display:block;font:700 21px/1 Grandstander,sans-serif;margin-top:4px}
+#proximos h3{font-size:25px;margin:16px 0 4px}#proximos .quando{font-weight:700}#proximos a,#doDia a{display:inline-block;padding:9px 0;font-weight:700;color:var(--azul)}
+#proximos .vazio{grid-column:1/-1;display:flex;gap:30px;align-items:center;background:var(--rosa);border-radius:34px 28px 38px 26px/28px 36px 26px 34px;padding:clamp(24px,4vw,44px)}#proximos .vazio img{width:112px;flex:none}#proximos .vazio h3{margin:0 0 6px;font-size:28px}#proximos .vazio .botao{display:inline-flex;margin-top:18px;padding:12px 26px;color:#fff}
+.agenda{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:34px}
+#doDia h3{font-size:30px}#doDia ul{list-style:none;margin:18px 0 0;padding:0}#doDia li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:20px;padding:18px 0;border-top:2px dotted #19355959}#doDia .dia{font-size:46px}#doDia .dia small{font-size:18px}#doDia li h4{font:700 22px/1.2 Grandstander,sans-serif;margin:0 0 4px}#doDia a{color:inherit}
+.tipos{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:30px 36px}.tipos img{width:92px;margin-left:-8px}.tipos h3{margin:10px 0 4px}
+@media(max-width:820px){.festa{display:block;min-height:0;padding-bottom:min(62vw,400px)!important}.festa .entra{width:min(92vw,600px)}.cama{margin-top:58px}.cama h2{max-width:calc(100% - 136px)}.agenda{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){#proximos .vazio{flex-direction:column;align-items:flex-start;gap:14px}}
 </style>
-<section class="faixa" id="datas"><h1>Eventos do PATA</h1><p class="intro">Veja o que vem por aí e participe.<span id="dica" hidden> Toque em um dia com o selo para ver os detalhes.</span></p>
-<div class="agenda"><div id="cal"><div class="mes"><button id="antes" aria-label="Mês anterior">‹</button><h3 id="nomeMes" aria-live="polite"></h3><button id="depois" aria-label="Próximo mês">›</button></div><div id="dias"></div></div>
-<div><div class="cama"><h3 id="tituloLista"></h3><button class="gatinho" aria-label="Tentar fazer carinho no gatinho que dorme"><svg class="soneca" viewBox="0 0 635 475" role="img" aria-label="Gatinho dormindo"><g class="corpo"><image href="arte/soneca-corpo.webp" width="635" height="475"/></g><g class="cabeca"><image href="arte/soneca-cabeca.webp" width="635" height="475"/></g><g class="corpo"><image href="arte/soneca-perna.webp" width="635" height="475"/></g><g class="z" style="--i:0"><image href="arte/soneca-z.webp" x="-55" y="-55" width="110" height="110"/></g><g class="z" style="--i:1"><image href="arte/soneca-z.webp" x="-55" y="-55" width="110" height="110"/></g><g class="z" style="--i:2"><image href="arte/soneca-z.webp" x="-55" y="-55" width="110" height="110"/></g></svg><i class="tapa"></i><canvas width="492" height="600" aria-hidden="true"></canvas><svg class="bate" viewBox="0 0 60 60" aria-hidden="true"><path d="M14 22 30 10M20 34 42 32M14 46 30 56" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/></svg></button></div><ul id="proximos" aria-live="polite"></ul><p class="nota" id="avisoDatas" hidden></p></div></div></section>
+<section class="faixa festa"><div class="fala"><h1>Eventos do PATA</h1><p>Venha com a gente! Cada encontro ajuda a cuidar de um animal resgatado.</p><a class="botao" href="https://www.instagram.com/pata.eel/" target="_blank" rel="noopener">Acompanhar no Instagram</a></div>
+<img class="entra" src="fotos/gata.webp" width="582" height="320" alt="Gata rajada de olhos grandes entrando pelo canto da tela"><svg class="pelo baixo" aria-hidden="true" style="fill:var(--branco)"><use href="#pelo2"/></svg></section>
+<section class="faixa miolo"><div class="cama"><h2>Próximos eventos</h2><button class="gatinho" aria-label="Tentar fazer carinho no gatinho que dorme"><svg class="soneca" viewBox="0 0 635 475" role="img" aria-label="Gatinho dormindo"><g class="corpo"><image href="arte/soneca-corpo.webp" width="635" height="475"/></g><g class="cabeca"><image href="arte/soneca-cabeca.webp" width="635" height="475"/></g><g class="corpo"><image href="arte/soneca-perna.webp" width="635" height="475"/></g><g class="z" style="--i:0"><image href="arte/soneca-z.webp" x="-55" y="-55" width="110" height="110"/></g><g class="z" style="--i:1"><image href="arte/soneca-z.webp" x="-55" y="-55" width="110" height="110"/></g><g class="z" style="--i:2"><image href="arte/soneca-z.webp" x="-55" y="-55" width="110" height="110"/></g></svg><i class="tapa"></i><canvas width="492" height="600" aria-hidden="true"></canvas><svg class="bate" viewBox="0 0 60 60" aria-hidden="true"><path d="M14 22 30 10M20 34 42 32M14 46 30 56" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/></svg></button></div><ul id="proximos" aria-live="polite"></ul><p class="nota" id="avisoDatas" hidden></p></section>
+<section class="faixa miolo" id="faixaCal" style="background:var(--amarelo)"><svg class="pelo" aria-hidden="true" style="fill:var(--branco)"><use href="#pelo3"/></svg>
+<h2>Calendário</h2><p>Toque em um dia com o selo para ver os detalhes.</p>
+<div class="agenda"><div id="cal"><div class="mes"><button id="antes" aria-label="Mês anterior">‹</button><h3 id="nomeMes" aria-live="polite"></h3><button id="depois" aria-label="Próximo mês">›</button></div><div id="dias"></div></div><div id="doDia" aria-live="polite"></div></div></section>
+<section class="faixa ultima"><svg class="pelo" id="peloTipos" aria-hidden="true" style="fill:var(--amarelo)"><use href="#pelo1"/></svg>
+<h2>O que a gente costuma fazer</h2>
+<ul class="tipos"><li><img src="arte/prato.webp" alt=""><h3>AUmoço</h3><p>Almoço beneficente com música, bingo e brechó.</p></li><li><img src="arte/torta.webp" alt=""><h3>Semana de Vendas</h3><p>Comidinhas e produtos do PATA no campus.</p></li><li><img src="arte/pata.webp" alt=""><h3>PATAs Abertas</h3><p>Visitas aos animais da UPA, com inscrição.</p></li><li><img src="arte/bilhete.webp" alt=""><h3>Rifas</h3><p>Sorteios com prêmios ao longo do ano.</p></li></ul>
+<p style="margin-top:40px">Quer ser parceiro ou doar um prêmio? <a href="https://www.instagram.com/pata.eel/" target="_blank" rel="noopener">Fale com a gente no Instagram</a>.</p></section>
 </main>
 
 <style>
@@ -287,39 +311,55 @@ const fotoUrl=s=>{const d=/^https:\/\/(?:drive|docs)\.google\.com\/.*?(?:\/d\/|[
 const url=s=>/^(https:\/\/|fotos\/)/.test(s||'')?esc(s):'';
 const INSTA='https://www.instagram.com/pata.eel/';
 let animais=[],esperando=!!PLANILHA;
-const filtros=['Todos','Para adoção','Lar temporário','Reservado','Adotado'];let atual='Todos';
+let atual='Todos';
+const LAR='Precisa de lar temporário',filtros=()=>['Todos','Para adoção',...(animais.some(a=>arruma(a).onde_esta===LAR)?[LAR]:[]),'Reservado','Adotado'];
+// Planilhas antigas usavam "Lar temporário" como situação: o animal está disponível e mora em um lar temporário
+const arruma=a=>a.situacao==='Lar temporário'?{...a,situacao:'Para adoção',onde_esta:a.onde_esta||'Em lar temporário'}:a;
+const idade=s=>/^\d+$/.test(s||'')?s+(+s===1?' ano':' anos'):s;
+const junta=l=>l.length>1?l.slice(0,-1).join(', ')+' e '+l.at(-1):l[0];
+function fatos(a){if(a.situacao==='Adotado')return'';const f=/^f/i.test(a.sexo||''),o=f?'a':'o',c=(a.castrado||'').toLowerCase(),v=(a.vacinado||'').toLowerCase(),s=[];
+if(a.onde_esta)s.push([a.onde_esta,a.onde_esta===LAR?'pede':'']);
+if(c==='sim')s.push(['Castrad'+o,'ok']);else if(c==='não')s.push(['Ainda não castrad'+o]);
+if(v==='sim')s.push(['Vacinad'+o,'ok']);else if(v==='em andamento')s.push(['Vacinas em andamento']);else if(v==='não')s.push(['Ainda não vacinad'+o]);
+const q=x=>[['crianças',a.criancas],['cães',a.caes],['gatos',a.gatos]].filter(y=>(y[1]||'').toLowerCase()===x).map(y=>y[0]),sim=q('sim'),nao=q('não'),talvez=q('ainda não sabemos');
+const t=[sim.length&&'Convive bem com '+junta(sim),nao.length&&'Não convive bem com '+junta(nao),talvez.length&&'Ainda não sabemos como fica com '+junta(talvez)].filter(Boolean);
+return(s.length?`<ul class="fatos">${s.map(([x,k])=>`<li${k?` class="${k}"`:''}>${esc(x)}</li>`).join('')}</ul>`:'')+(t.length?`<p class="convivio">${t.join('. ')}.</p>`:'')}
 const fundos=['#f3cfc2','#fbe3c5','#2e62a6','#f25151'];
 function desenhar(){
 $('filtros').hidden=!animais.length;
-$('filtros').innerHTML=filtros.map(f=>`<button aria-pressed="${f===atual}">${f}</button>`).join('');
-const l=animais.filter(a=>atual==='Todos'||a.situacao===atual);
-$('lista').innerHTML=l.map((a,i)=>{const gato=/gat/i.test(a.especie),foto=fotoUrl(a.foto),desenho=o=>`<svg style="${a.v||'--p:#f2b366;--s:#c97f35;--l:#fff3e2;--c:#193559'}${o?';display:none':''}" aria-hidden="true"><use href="#${gato?'gato':'cao'}"/></svg>`;
-return `<article><div class="moldura"><div class="foto r${i%4+1}" style="background:${a.f||fundos[i%4]}">${foto?`<img src="${foto}" alt="Foto de ${esc(a.nome)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.nextElementSibling.style.display='';this.remove()">${desenho(1)}`:desenho()}</div><span class="etiqueta" data-s="${esc(a.situacao)}">${esc(a.situacao)}</span></div>
-<h3>${esc(a.nome)}</h3><p>${[a.sexo,a.idade,a.porte&&"porte "+a.porte.toLowerCase()].filter(Boolean).map(esc).join(', ')}</p><p>${esc(a.descricao)}</p>${a.situacao==='Adotado'?'':(['Lar temporário','Para adoção'].includes(a.situacao)?`<a href="${adotar(a.nome)}" target="_blank" rel="noopener">Quero adotar ${esc(a.nome)}</a>`:'')+(url(a.link)||a.situacao==='Reservado'?`<a href="${url(a.link)||INSTA}">Ver no Instagram</a>`:'')}</article>`}).join('')||(animais.length?'<p>Nenhum animal nesta situação agora. Acompanhe as novidades no Instagram.</p>':esperando?'<p>Carregando os animais...</p>':`<div class="breve"><img src="arte/casa.webp" alt=""><div><h3>Nenhum animal na lista agora</h3><p>Veja as novidades no Instagram.</p><a class="botao" href="${INSTA}">Ver no Instagram</a></div></div>`);$('indeciso').hidden=!animais.length}
+$('filtros').innerHTML=filtros().map(f=>`<button aria-pressed="${f===atual}">${f}</button>`).join('');
+const l=animais.map(arruma).filter(a=>atual==='Todos'||a.situacao===atual||atual===LAR&&a.onde_esta===LAR&&a.situacao!=='Adotado');
+$('lista').innerHTML=l.map((a,i)=>{const gato=/gat/i.test(a.especie),foto=fotoUrl(a.foto),semFoto=o=>`<span class="sem" ${o?' style="display:none"':''}>Sem imagem</span>`;
+return `<article><div class="moldura"><div class="foto r${i%4+1}" style="background:${a.f||fundos[i%4]}">${foto?`<img src="${foto}" alt="Foto de ${esc(a.nome)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.nextElementSibling.style.display='';this.remove()">${semFoto(1)}`:semFoto()}</div><span class="etiqueta" data-s="${esc(a.situacao)}">${esc(a.situacao)}</span></div>
+<h3>${esc(a.nome)}</h3><p>${[a.sexo,idade(a.idade),a.porte&&"porte "+a.porte.toLowerCase()].filter(Boolean).map(esc).join(', ')}</p><p>${esc(a.descricao)}</p>${fatos(a)}${a.situacao==='Adotado'?'':(a.situacao==='Para adoção'?`<a href="${adotar(a.nome)}" target="_blank" rel="noopener">Quero adotar ${esc(a.nome)}</a>`:'')+(a.onde_esta===LAR?`<a href="#lar">Quero acolher ${esc(a.nome)}</a>`:'')+(url(a.link)||a.situacao==='Reservado'?`<a href="${url(a.link)||INSTA}">Ver no Instagram</a>`:'')}</article>`}).join('')||(animais.length?'<p>Nenhum animal nesta situação agora. Acompanhe as novidades no Instagram.</p>':esperando?'<p>Carregando os animais...</p>':`<div class="breve"><img src="arte/casa.webp" alt=""><div><h3>Nenhum animal na lista agora</h3><p>Veja as novidades no Instagram.</p><a class="botao" href="${INSTA}">Ver no Instagram</a></div></div>`);$('indeciso').hidden=!animais.length}
 $('filtros').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;atual=b.textContent;desenhar();[...$('filtros').children].find(x=>x.textContent===atual).focus()});
 function lerCSV(t){const r=[[]];let c='',q=false;for(let i=0;i<t.length;i++){const x=t[i];if(q){if(x==='"'){if(t[i+1]==='"'){c+='"';i++}else q=false}else c+=x}else if(x==='"')q=true;else if(x===','){r.at(-1).push(c);c=''}else if(x==='\n'){r.at(-1).push(c.trim());c='';r.push([])}else c+=x}r.at(-1).push(c.trim());
 const h=r.shift().map(s=>s.trim().toLowerCase());return r.map(l=>Object.fromEntries(h.map((k,i)=>[k,(l[i]||'').trim()]))).filter(a=>a.nome||a.evento)}
 desenhar();
 if(PLANILHA)fetch(PLANILHA).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{esperando=false;animais=lerCSV(t);$('aviso').hidden=true;desenhar()}).catch(()=>{esperando=false;animais=[];$('aviso').hidden=false;$('aviso').textContent='Não foi possível carregar a lista agora. Veja os animais no nosso Instagram.';desenhar()});
 
-let eventos=[],esperandoDatas=!!PLANILHA_DATAS;
+let eventos=[];
+let esperandoDatas=!!PLANILHA_DATAS;
 const MESES='Janeiro Fevereiro Março Abril Maio Junho Julho Agosto Setembro Outubro Novembro Dezembro'.split(' ');
 const lerData=s=>{const m=/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(s||'');return m?new Date(+m[3],m[2]-1,+m[1]):null};
 const hoje=new Date(new Date().setHours(0,0,0,0)),fmt=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0');
 let mes,dia=null,lista=[];
 function prepararDatas(){lista=eventos.map(e=>{const a=lerData(e.inicio),b=lerData(e.fim)||a;return{...e,a,b:b<a?a:b}}).filter(e=>e.a).sort((x,y)=>x.a-y.a);
-const d=(lista.find(e=>e.b>=hoje)||{a:hoje}).a;mes=new Date(d.getFullYear(),d.getMonth(),1);dia=null;$('dica').hidden=!lista.length;desenharDatas()}
+const d=(lista.find(e=>e.b>=hoje)||{a:hoje}).a;mes=new Date(d.getFullYear(),d.getMonth(),1);dia=null;desenharDatas()}
 function desenharDatas(){
 const y=mes.getFullYear(),m=mes.getMonth(),n=new Date(y,m+1,0).getDate();$('nomeMes').textContent=MESES[m]+' de '+y;
 let s=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'].map(x=>`<b>${x}</b>`).join('')+'<span></span>'.repeat(mes.getDay());
 for(let i=1;i<=n;i++){const d=new Date(y,m,i),ev=lista.filter(e=>e.a<=d&&e.b>=d),h=+d===+hoje?' hoje':'';
 s+=ev.length?`<button data-d="${i}" class="${d<hoje?'passou':''}${h}" aria-pressed="${dia!==null&&+dia===+d}" aria-label="${i} de ${MESES[m]}: ${ev.map(e=>esc(e.evento)).join(', ')}"><svg aria-hidden="true"><use href="#selo"/></svg><i>${i}</i></button>`:`<span class="${h}">${i}</span>`}
 $('dias').innerHTML=s;
-const l=dia?lista.filter(e=>e.a<=dia&&e.b>=dia):lista.filter(e=>e.b>=hoje).slice(0,5);
-$('tituloLista').textContent=dia?`${dia.getDate()} de ${MESES[dia.getMonth()].toLowerCase()}`:'Próximos eventos';
-$('proximos').innerHTML=l.map(e=>{const varios=+e.b!==+e.a,fim=new Date(e.b.getFullYear(),e.b.getMonth(),e.b.getDate()+1);
-const g='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('PATA: '+e.evento)+'&dates='+fmt(e.a)+'/'+fmt(fim)+'&location='+encodeURIComponent(e.local||'')+'&details='+encodeURIComponent([e.horario,e.descricao].filter(Boolean).join('. '));
-return `<li><div class="dia">${e.a.getDate()}<small>${MESES[e.a.getMonth()].slice(0,3).toLowerCase()}</small></div><div><h3>${esc(e.evento)}</h3><p>${[varios?`até ${e.b.getDate()} de ${MESES[e.b.getMonth()].toLowerCase()}`:'',e.horario,e.local].filter(Boolean).map(esc).join(', ')}</p><p>${esc(e.descricao)}</p><a href="${esc(g)}">Salvar no Google Agenda</a></div></li>`}).join('')||`<li style="display:block">${esperandoDatas?'Carregando as datas...':lista.length?'Nenhum evento marcado por enquanto. Acompanhe as novidades no Instagram.':`<h3>Datas em breve</h3><p>Ainda estamos fechando o calendário. Os próximos eventos saem primeiro no nosso <a href="${INSTA}">Instagram</a>.</p>`}</li>`}
+const ate=e=>+e.b!==+e.a?`até ${e.b.getDate()} de ${MESES[e.b.getMonth()].toLowerCase()}`:'',quando=e=>[ate(e),e.horario,e.local].filter(Boolean).map(esc).join(', '),sigla=e=>`<div class="dia">${e.a.getDate()}<small>${MESES[e.a.getMonth()].slice(0,3).toLowerCase()}</small></div>`;
+const salvar=e=>`<a href="${esc('https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('PATA: '+e.evento)+'&dates='+fmt(e.a)+'/'+fmt(new Date(e.b.getFullYear(),e.b.getMonth(),e.b.getDate()+1))+'&location='+encodeURIComponent(e.local||'')+'&details='+encodeURIComponent([e.horario,e.descricao].filter(Boolean).join('. ')))}" target="_blank" rel="noopener">Salvar no Google Agenda</a>`;
+// O desenho de cada evento é escolhido pelo nome
+const icone=n=>([[/aumo|almo[cç]/i,'prato'],[/brech|camis/i,'camiseta'],[/venda/i,'torta'],[/abertas|upa|visita/i,'pata'],[/rifa|bingo|sorte/i,'bilhete'],[/ado[cç]|feira/i,'coracao'],[/recep/i,'megafone']].find(x=>x[0].test(n))||[0,'calendario'])[1];
+$('proximos').innerHTML=lista.filter(e=>e.b>=hoje).slice(0,6).map((e,i)=>`<li><div class="bloco r${i%4+1}" style="background:${['var(--rosa)','#fbe3c5'][i%2]}">${sigla(e)}<img src="arte/${icone(e.evento)}.webp" alt=""></div><h3>${esc(e.evento)}</h3><p class="quando">${quando(e)}</p><p>${esc(e.descricao)}</p>${salvar(e)}</li>`).join('')||(esperandoDatas?'<li>Carregando as datas...</li>':`<li class="vazio"><img src="arte/calendario.webp" alt=""><div><h3>Datas em breve</h3><p>Os próximos eventos saem primeiro no nosso Instagram.</p><a class="botao" href="${INSTA}" target="_blank" rel="noopener">Ver no Instagram</a></div></li>`);
+const nome=MESES[m].toLowerCase(),d1=new Date(y,m,1),d2=new Date(y,m,n),doMes=lista.filter(e=>dia?e.a<=dia&&e.b>=dia:e.a<=d2&&e.b>=d1);
+$('doDia').innerHTML=`<h3>${dia?dia.getDate()+' de '+nome:'Em '+nome}</h3>`+(doMes.length?`<ul>${doMes.map(e=>`<li>${sigla(e)}<div><h4>${esc(e.evento)}</h4><p>${quando(e)}</p>${dia?`<p>${esc(e.descricao)}</p>${e.b>=hoje?salvar(e):''}`:''}</div></li>`).join('')}</ul>`:'<p style="margin-top:12px">Nada marcado neste mês. Use as setas para ver os outros.</p>');
+$('faixaCal').hidden=!lista.length;$('peloTipos').style.fill=lista.length?'var(--amarelo)':'var(--branco)'}
 const andar=k=>{mes=new Date(mes.getFullYear(),mes.getMonth()+k,1);dia=null;desenharDatas()};
 $('antes').addEventListener('click',()=>andar(-1));$('depois').addEventListener('click',()=>andar(1));
 $('dias').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=new Date(mes.getFullYear(),mes.getMonth(),+b.dataset.d);dia=dia&&+dia===+d?null:d;desenharDatas();$('dias').querySelector(`[data-d="${b.dataset.d}"]`).focus()});
