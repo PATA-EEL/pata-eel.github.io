@@ -172,7 +172,7 @@ header img{width:56px;height:56px}
 
 <style>
 #areas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:30px 24px;margin-top:34px}
-#areas .retrato{height:160px;display:grid;place-items:center}#areas .retrato img{width:112px}#areas article:hover img{animation:treme .4s 2}#areas h3{margin:14px 0 4px}
+#areas .retrato{height:160px;display:grid;place-items:center}#areas .retrato .icone{width:112px}#areas.gente .retrato{height:auto;aspect-ratio:1/.95}#areas.gente .icone{width:136px}#areas .retrato{position:relative}#areas .fotos{position:absolute;inset:0;display:flex;gap:4px}#areas .fotos img{flex:1;min-width:0;width:0;height:100%;object-fit:cover;object-position:50% 25%}#areas .pessoa{line-height:1.35}#areas .pessoa+p:not(.pessoa){margin-top:6px}#areas article:hover .icone{animation:treme .4s 2}#areas h3{margin:14px 0 4px}
 </style>
 <section class="faixa" id="equipe"><svg class="pelo" aria-hidden="true" style="fill:var(--amarelo)"><use href="#pelo1"/></svg>
 <svg class="trilha" style="right:6vw;top:62px;width:min(400px,29vw)" viewBox="0 0 460 120" aria-hidden="true" fill="#f2b366"><g transform="translate(16 44) rotate(104) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:0.00s"/></g><g transform="translate(63 86) rotate(100) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:0.34s"/></g><g transform="translate(110 59) rotate(91) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:0.68s"/></g><g transform="translate(157 88) rotate(81) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:1.02s"/></g><g transform="translate(204 46) rotate(76) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:1.36s"/></g><g transform="translate(251 67) rotate(79) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:1.70s"/></g><g transform="translate(298 29) rotate(87) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:2.04s"/></g><g transform="translate(345 63) rotate(97) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:2.38s"/></g><g transform="translate(392 40) rotate(103) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:2.72s"/></g><g transform="translate(439 83) rotate(103) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:3.06s"/></g></svg><h2>Quem faz o PATA acontecer</h2><div id="areas"></div>
@@ -384,7 +384,7 @@ $('listaProjetos').innerHTML=[
 ['Semana de Vendas','Uma semana de vendas no campus para reforçar o caixa.','torta'],
 ['Rifas','Sorteios com prêmios, organizados ao longo do ano.','bilhete']
 ].map(([t,d,m])=>`<li><img src="arte/${m}.webp" alt="" loading="lazy"><div><h3>${t}</h3><p>${d}</p></div></li>`).join('');
-$('areas').innerHTML=[
+const AREAS=[
 ['Presidência','Representa a entidade e guia a gestão.','#f3cfc2','coroa'],
 ['Gestão de Patinhas','Acompanha os casos, resgates e lares temporários.','#f2b366','pata'],
 ['Eventos','Planeja e realiza as ações do ano.','#f3cfc2','calendario'],
@@ -392,7 +392,16 @@ $('areas').innerHTML=[
 ['Captação de Recursos','Busca parceiros e doações.','#f2b366','cofre'],
 ['Administrativo e Financeiro','Cuida do caixa e presta contas.','#f25151','calculadora'],
 ['Gestão de Pessoas','Recebe e acompanha os voluntários.','#f3cfc2','balao']
-].map(([t,d,c,m],i)=>`<article><div class="retrato r${i%4+1}" style="background:${c}"><img src="arte/${m}.webp" alt="" loading="lazy"></div><h3>${t}</h3><p>${d}</p></article>`).join('');
+];
+const simples=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
+function desenharAreas(gente){const algum=gente.some(p=>fotoUrl(p.foto));$('areas').classList.toggle('gente',algum);
+$('areas').innerHTML=AREAS.map(([t,d,c,m],i)=>{const g=gente.filter(p=>simples(p.area)===simples(t)).sort((a,b)=>/^vice/i.test(a.cargo)-/^vice/i.test(b.cargo)).slice(0,3),f=g.filter(p=>fotoUrl(p.foto)),icone=o=>`<img class="icone" src="arte/${m}.webp" alt="" loading="lazy"${o?' style="display:none"':''}>`;
+return `<article><div class="retrato r${i%4+1}" style="background:${c}">${f.length?`<div class="fotos">${f.map(p=>`<img src="${fotoUrl(p.foto)}" alt="Foto de ${esc(p.nome)}" loading="lazy" referrerpolicy="no-referrer">`).join('')}</div>`:''}${icone(f.length)}</div><h3>${t}</h3>${g.map(p=>`<p class="pessoa"><b>${esc(p.nome)}</b>${p.cargo?`, ${esc(p.cargo.toLowerCase())}`:''}</p>`).join('')}<p>${d}</p></article>`}).join('');
+// Foto que não abre dá lugar ao desenho da área
+for(const x of $('areas').querySelectorAll('.fotos img'))x.addEventListener('error',()=>{const f=x.parentNode;x.remove();if(!f.children.length){f.nextElementSibling.style.display='';f.remove()}})}
+desenharAreas([]);
+const linkDiretoria=typeof PLANILHA_DIRETORIA==='undefined'?'':PLANILHA_DIRETORIA;
+if(linkDiretoria)fetch(linkDiretoria).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>desenharAreas(lerCSV(t))).catch(()=>{});
 // Calopsita: bate as asas, vira de um lado para o outro e solta dinheiro de mentirinha
 {const c=document.querySelector('.calo'),v=c.firstElementChild,q=[...v.children].slice(0,4),passos=[3,1,2,1];let fim=0,roda=0;
 const quadro=k=>q.forEach((e,i)=>e.style.opacity=+(i===k)),tira=t=>{clearTimeout(roda);roda=setTimeout(()=>{c.classList.remove('estilosa');if(calmo)quadro(0)},t)};
