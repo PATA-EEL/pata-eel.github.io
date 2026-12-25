@@ -391,7 +391,7 @@ const AREAS=[
 ['Marketing','Divulga os animais e o trabalho do PATA.','#f3cfc2','megafone'],
 ['Captação de Recursos','Busca parceiros e doações.','#f2b366','cofre'],
 ['Administrativo e Financeiro','Cuida do caixa e presta contas.','#f25151','calculadora'],
-['Gestão de Pessoas','Recebe e acompanha os voluntários.','#f3cfc2','balao']
+['Gestão de Pessoas','Recebe e acompanha os assessores.','#f3cfc2','balao']
 ];
 const simples=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
 function desenharAreas(gente){const algum=gente.some(p=>fotoUrl(p.foto));$('areas').classList.toggle('gente',algum);
