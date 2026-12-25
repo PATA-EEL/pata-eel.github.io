@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>PATA | Proteção, Amparo e Tratamento Animal</title>
 <meta name="description" content="Entidade estudantil da EEL-USP que cuida de cães e gatos abandonados em Lorena. Conheça os animais para adoção, os projetos e como ajudar.">
-<!-- Enquanto o site tiver animais e datas de exemplo, a linha abaixo pede ao Google para não mostrá-lo. Apague-a na hora de divulgar. -->
+<!-- Enquanto o site não for divulgado, a linha abaixo pede ao Google para não mostrá-lo. Apague-a na hora de divulgar. -->
 <meta name="robots" content="noindex">
 <meta property="og:title" content="PATA | Proteção, Amparo e Tratamento Animal">
 <meta property="og:description" content="Entidade estudantil da EEL-USP que cuida de cães e gatos abandonados em Lorena. Conheça os animais para adoção, os projetos e como ajudar.">
@@ -45,6 +45,7 @@ p{margin:0;max-width:62ch}a{color:inherit}img,svg{display:block;max-width:100%}
 .voa{opacity:0;position:absolute;z-index:4;width:30px!important;left:45%;top:10%;pointer-events:none;animation:voa 1.1s ease-out forwards}@keyframes voa{0%{opacity:1}to{transform:translate(var(--x),-120px) rotate(var(--g));opacity:0}}
 .trilha{position:absolute;pointer-events:none}@media(max-width:820px){.trilha{position:static;width:210px!important;margin-bottom:14px}}.trilha use{transform-box:fill-box;transform-origin:center}.trilha.visto use{animation:pisa 7s infinite both}@keyframes pisa{0%{opacity:0;transform:scale(1.8)}4%{opacity:1;transform:scale(.86)}7%,58%{opacity:1;transform:none}70%,100%{opacity:0;transform:scale(.95)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+.breve{grid-column:1/-1;display:flex;gap:28px;align-items:center;background:var(--rosa);border-radius:34px 28px 38px 26px/28px 36px 26px 34px;padding:clamp(24px,4vw,40px)}.breve img{width:104px;flex:none}.breve h3{font-size:26px}.breve p{margin:8px 0 18px}#lista .breve a.botao{display:inline-flex;margin:0;padding:13px 26px;color:#fff;text-decoration:none}#proximos li>p{line-height:1.5}[hidden]{display:none!important}@media(max-width:560px){.breve{flex-direction:column;align-items:flex-start;gap:14px}}
 </style>
 </head>
 <body>
@@ -130,7 +131,7 @@ header img{width:56px;height:56px}
 <section class="faixa" id="animais">
 <div class="topo"><h2>Conheça quem espera por você</h2><div class="filtros" id="filtros" role="group" aria-label="Filtrar animais"></div></div>
 <div id="lista" aria-live="polite"></div>
-<p class="nota" id="aviso">Fotos do acervo do PATA, com nomes e dados de exemplo. Estes animais não estão anunciados para adoção. Os cartões reais virão da planilha preenchida pela Gestão de Patinhas.</p>
+<p class="nota" id="aviso" hidden></p>
 </section>
 
 <style>
@@ -162,7 +163,7 @@ header img{width:56px;height:56px}
 </style>
 <section class="faixa" id="equipe"><svg class="pelo" aria-hidden="true" style="fill:var(--amarelo)"><use href="#pelo1"/></svg>
 <svg class="trilha" style="right:6vw;top:62px;width:min(400px,29vw)" viewBox="0 0 460 120" aria-hidden="true" fill="#f2b366"><g transform="translate(16 44) rotate(104) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:0.00s"/></g><g transform="translate(63 86) rotate(100) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:0.34s"/></g><g transform="translate(110 59) rotate(91) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:0.68s"/></g><g transform="translate(157 88) rotate(81) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:1.02s"/></g><g transform="translate(204 46) rotate(76) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:1.36s"/></g><g transform="translate(251 67) rotate(79) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:1.70s"/></g><g transform="translate(298 29) rotate(87) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:2.04s"/></g><g transform="translate(345 63) rotate(97) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:2.38s"/></g><g transform="translate(392 40) rotate(103) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:2.72s"/></g><g transform="translate(439 83) rotate(103) translate(-15 -15)"><use href="#pata" width="30" height="30" style="animation-delay:3.06s"/></g></svg><h2>Quem faz o PATA acontecer</h2><div id="areas"></div>
-<p class="nota">As fotos e os apelidos da gestão 2027 entram aqui, com a autorização de cada pessoa.</p></section>
+</section>
 
 <style>
 #ajudar{background:var(--azul);color:#fff}#ajudar>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:32px 48px;margin:34px 0}#gata{position:absolute;right:4vw;top:-210px;width:210px;z-index:2}#gata .bicho{width:100%}#gata .pisca{transform-origin:50% 0;animation:palpebra 6.5s ease-in-out infinite}#gata .cilio{opacity:0;animation:cilio 6.5s linear infinite}#gata .feliz .cilio{animation:none}#gata .feliz .pisca{animation:none;transform:none}@keyframes palpebra{0%,86%{transform:scaleY(0)}91%,94%{transform:scaleY(1)}100%{transform:scaleY(0)}}@keyframes cilio{0%,90%{opacity:0}91%,94%{opacity:1}95%,100%{opacity:0}}#gata .bicho>img.amassa{position:relative}#gata .cauda{position:absolute;left:-5.68%;top:0;width:111.36%;height:100%;pointer-events:none}#gata .bicho>.mao-carinho{left:23%;width:50%;margin-top:-15.5%}@media(max-width:760px){#ajudar{padding-top:104px!important}#gata{width:160px;top:-167px;right:8px}#equipe{padding-bottom:200px!important}}
@@ -187,7 +188,7 @@ header img{width:56px;height:56px}
 
 <main id="paginaEventos" hidden>
 <style>
-#datas{background:var(--rosa);min-height:calc(100vh - 70px)}.soneca{position:absolute;right:6vw;top:84px;width:180px;height:134px;overflow:visible}.soneca .corpo{transform-origin:400px 466px;animation:respira 3.6s ease-in-out infinite}.soneca .cabeca{transform-origin:200px 445px;animation:cochila 3.6s .2s ease-in-out infinite}@keyframes respira{0%,100%{transform:none}44%,54%{transform:scale(1.018,1.055)}}@keyframes cochila{0%,100%{transform:none}44%,54%{transform:translateY(-5px) rotate(-.8deg)}}.soneca .z{transform:translate(calc(110px + var(--i)*62px),calc(150px - var(--i)*105px)) scale(calc(.8 + var(--i)*.25));animation:zz 10.8s calc(var(--i)*-3.6s) linear infinite}.soneca .z image{animation:flutua 2.6s ease-in-out infinite alternate}@keyframes zz{0%{opacity:0;transform:translate(112px,185px) scale(.5)}8%{opacity:1}38%{opacity:1}60%,100%{opacity:0;transform:translate(236px,-115px) scale(1.5)}}@keyframes flutua{from{transform:translateX(-18px) rotate(-7deg)}to{transform:translateX(18px) rotate(7deg)}}@media(max-width:820px){.soneca{position:static;display:block;width:150px;height:112px;margin:0 0 18px}}#datas{padding-bottom:230px}#datas .intro{font-size:20px;margin-top:16px}#datas .agenda{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start;margin-top:32px}
+#datas{background:var(--rosa);min-height:calc(100vh - 70px)}.soneca{position:absolute;right:6vw;top:84px;width:180px;height:134px;overflow:visible}.soneca .corpo{transform-origin:400px 466px;animation:respira 3.6s ease-in-out infinite}.soneca .cabeca{transform-origin:200px 445px;animation:cochila 3.6s .2s ease-in-out infinite}@keyframes respira{0%,100%{transform:none}44%,54%{transform:scale(1.018,1.055)}}@keyframes cochila{0%,100%{transform:none}44%,54%{transform:translateY(-5px) rotate(-.8deg)}}.soneca .z{transform:translate(calc(110px + var(--i)*62px),calc(150px - var(--i)*105px)) scale(calc(.8 + var(--i)*.25));animation:zz 10.8s calc(var(--i)*-3.6s) linear infinite}.soneca .z image{animation:flutua 2.6s ease-in-out infinite alternate}@keyframes zz{0%{opacity:0;transform:translate(112px,185px) scale(.5)}8%{opacity:1}38%{opacity:1}60%,100%{opacity:0;transform:translate(236px,-115px) scale(1.5)}}@keyframes flutua{from{transform:translateX(-18px) rotate(-7deg)}to{transform:translateX(18px) rotate(7deg)}}@media(max-width:820px){.soneca{position:static;display:block;width:150px;height:112px;margin:0 0 18px}}#datas{padding-bottom:230px}@media(min-width:821px){#datas .intro{max-width:min(62ch,calc(100% - 200px))}}#datas .intro{font-size:20px;margin-top:16px}#datas .agenda{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start;margin-top:32px}
 #cal{background:#fff;border-radius:34px 28px 38px 26px/28px 36px 26px 34px;padding:clamp(14px,2.4vw,28px)}#cal .mes{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}#cal .mes h3{font-size:27px}#cal .mes button{width:46px;height:46px;border:2px solid var(--marinho);border-radius:50%;background:none;color:inherit;font:700 20px/1 Figtree,sans-serif;cursor:pointer}
 #dias{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}#dias b{font-size:14px;font-weight:700;color:var(--azul);padding:6px 0}
 #dias>span,#dias button{aspect-ratio:1;display:grid;place-items:center;font:500 17px Figtree,sans-serif;border-radius:14px;color:inherit;padding:0}
@@ -198,9 +199,9 @@ header img{width:56px;height:56px}
 @media(max-width:820px){#datas .agenda{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){#cal .mes h3{font-size:21px}#dias button svg{width:96%;height:96%}#dias button i{left:auto;top:auto;right:-3px;bottom:-4px;font-size:13px;padding:0 4px}}
 </style>
-<section class="faixa" id="datas"><svg class="soneca" viewBox="0 0 635 475" role="img" aria-label="Gatinho dormindo"><g class="corpo"><image href="arte/soneca-corpo.webp" width="635" height="475"/></g><g class="cabeca"><image href="arte/soneca-cabeca.webp" width="635" height="475"/></g><g class="corpo"><image href="arte/soneca-perna.webp" width="635" height="475"/></g><g class="z" style="--i:0"><image href="arte/soneca-z.webp" x="-55" y="-55" width="110" height="110"/></g><g class="z" style="--i:1"><image href="arte/soneca-z.webp" x="-55" y="-55" width="110" height="110"/></g><g class="z" style="--i:2"><image href="arte/soneca-z.webp" x="-55" y="-55" width="110" height="110"/></g></svg><h1>Eventos do PATA</h1><p class="intro">Veja o que vem por aí e participe. Toque em um dia com o selo para ver os detalhes.</p>
+<section class="faixa" id="datas"><svg class="soneca" viewBox="0 0 635 475" role="img" aria-label="Gatinho dormindo"><g class="corpo"><image href="arte/soneca-corpo.webp" width="635" height="475"/></g><g class="cabeca"><image href="arte/soneca-cabeca.webp" width="635" height="475"/></g><g class="corpo"><image href="arte/soneca-perna.webp" width="635" height="475"/></g><g class="z" style="--i:0"><image href="arte/soneca-z.webp" x="-55" y="-55" width="110" height="110"/></g><g class="z" style="--i:1"><image href="arte/soneca-z.webp" x="-55" y="-55" width="110" height="110"/></g><g class="z" style="--i:2"><image href="arte/soneca-z.webp" x="-55" y="-55" width="110" height="110"/></g></svg><h1>Eventos do PATA</h1><p class="intro">Veja o que vem por aí e participe.<span id="dica" hidden> Toque em um dia com o selo para ver os detalhes.</span></p>
 <div class="agenda"><div id="cal"><div class="mes"><button id="antes" aria-label="Mês anterior">‹</button><h3 id="nomeMes" aria-live="polite"></h3><button id="depois" aria-label="Próximo mês">›</button></div><div id="dias"></div></div>
-<div><h3 id="tituloLista"></h3><ul id="proximos" aria-live="polite"></ul><p class="nota" id="avisoDatas">Datas de exemplo, ainda não confirmadas pela gestão.</p></div></div></section>
+<div><h3 id="tituloLista"></h3><ul id="proximos" aria-live="polite"></ul><p class="nota" id="avisoDatas" hidden></p></div></div></section>
 </main>
 
 <style>
@@ -215,37 +216,29 @@ footer{background:var(--marinho);color:#fff;display:flex;flex-wrap:wrap;gap:28px
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const url=s=>/^(https:\/\/|fotos\/)/.test(s||'')?esc(s):'';
 const INSTA='https://www.instagram.com/pata.eel/';
-let animais=[
-{nome:'Paçoca',especie:'cachorro',sexo:'Fêmea',idade:'2 anos',porte:'Médio',situacao:'Para adoção',descricao:'Calma, gosta de colo e de passeio curto.',foto:'fotos/exemplo-1.jpg',v:'--p:#c97f35;--s:#8a5220;--l:#fbe3c5;--c:#f25151',f:'#f3cfc2'},
-{nome:'Nanquim',especie:'gato',sexo:'Macho',idade:'3 meses',porte:'Pequeno',situacao:'Reservado',descricao:'Filhote curioso, já usa a caixinha de areia.',foto:'fotos/exemplo-2.jpg',v:'--p:#193559;--s:#5f86b8;--l:#dfe8f3;--c:#f25151',f:'#f2b366'},
-{nome:'Farofa',especie:'cachorro',sexo:'Macho',idade:'1 ano',porte:'Médio',situacao:'Lar temporário',descricao:'Brincalhão e cheio de energia, precisa de um lar por algumas semanas.',foto:'fotos/exemplo-3.jpg',v:'--p:#fff3e2;--s:#c97f35;--l:#fff;--c:#193559',f:'#2e62a6'},
-{nome:'Canjica',especie:'gato',sexo:'Fêmea',idade:'3 anos',porte:'Pequeno',situacao:'Adotado',descricao:'Já está em casa com a família nova.',foto:'fotos/exemplo-4.jpg',v:'--p:#f2b366;--s:#c97f35;--l:#fff3e2;--c:#193559;--o:#fff',f:'#f25151'}];
+let animais=[],esperando=!!PLANILHA;
 const filtros=['Todos','Para adoção','Lar temporário','Reservado','Adotado'];let atual='Todos';
 const fundos=['#f3cfc2','#f2b366','#2e62a6','#f25151'];
 function desenhar(){
+$('filtros').hidden=!animais.length;
 $('filtros').innerHTML=filtros.map(f=>`<button aria-pressed="${f===atual}">${f}</button>`).join('');
 const l=animais.filter(a=>atual==='Todos'||a.situacao===atual);
 $('lista').innerHTML=l.map((a,i)=>{const gato=/gat/i.test(a.especie),foto=url(a.foto);
 return `<article><div class="moldura"><div class="foto r${i%4+1}" style="background:${a.f||fundos[i%4]}">${foto?`<img src="${foto}" alt="Foto de ${esc(a.nome)}" loading="lazy">`:`<svg style="${a.v||'--p:#f2b366;--s:#c97f35;--l:#fff3e2;--c:#193559'}" aria-hidden="true"><use href="#${gato?'gato':'cao'}"/></svg>`}</div><span class="etiqueta" data-s="${esc(a.situacao)}">${esc(a.situacao)}</span></div>
-<h3>${esc(a.nome)}</h3><p>${[a.sexo,a.idade,a.porte&&"porte "+a.porte.toLowerCase()].filter(Boolean).map(esc).join(', ')}</p><p>${esc(a.descricao)}</p>${a.situacao==='Adotado'?'':`<a href="${url(a.link)||INSTA}">Quero saber mais</a>`}</article>`}).join('')||'<p>Nenhum animal nesta situação agora. Acompanhe as novidades no Instagram.</p>'}
+<h3>${esc(a.nome)}</h3><p>${[a.sexo,a.idade,a.porte&&"porte "+a.porte.toLowerCase()].filter(Boolean).map(esc).join(', ')}</p><p>${esc(a.descricao)}</p>${a.situacao==='Adotado'?'':`<a href="${url(a.link)||INSTA}">Quero saber mais</a>`}</article>`}).join('')||(animais.length?'<p>Nenhum animal nesta situação agora. Acompanhe as novidades no Instagram.</p>':esperando?'<p>Carregando os animais...</p>':`<div class="breve"><img src="arte/casa.webp" alt=""><div><h3>Em breve, nossos animais para adoção</h3><p>Estamos preparando esta página. Enquanto isso, conheça quem está esperando por um lar no nosso Instagram.</p><a class="botao" href="${INSTA}">Ver no Instagram</a></div></div>`)}
 $('filtros').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;atual=b.textContent;desenhar();[...$('filtros').children].find(x=>x.textContent===atual).focus()});
 function lerCSV(t){const r=[[]];let c='',q=false;for(let i=0;i<t.length;i++){const x=t[i];if(q){if(x==='"'){if(t[i+1]==='"'){c+='"';i++}else q=false}else c+=x}else if(x==='"')q=true;else if(x===','){r.at(-1).push(c);c=''}else if(x==='\n'){r.at(-1).push(c.trim());c='';r.push([])}else c+=x}r.at(-1).push(c.trim());
 const h=r.shift().map(s=>s.trim().toLowerCase());return r.map(l=>Object.fromEntries(h.map((k,i)=>[k,(l[i]||'').trim()]))).filter(a=>a.nome||a.evento)}
 desenhar();
-if(PLANILHA)fetch(PLANILHA).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{animais=lerCSV(t);$('aviso').hidden=true;desenhar()}).catch(()=>{animais=[];$('aviso').textContent='Não foi possível carregar a lista agora. Veja os animais no nosso Instagram.';desenhar()});
+if(PLANILHA)fetch(PLANILHA).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{esperando=false;animais=lerCSV(t);$('aviso').hidden=true;desenhar()}).catch(()=>{esperando=false;animais=[];$('aviso').hidden=false;$('aviso').textContent='Não foi possível carregar a lista agora. Veja os animais no nosso Instagram.';desenhar()});
 
-let eventos=[
-{evento:'Semana de Recepção',inicio:'22/02/2027',fim:'26/02/2027',local:'EEL-USP',descricao:'Venha conhecer o PATA no nosso stand.'},
-{evento:'PATAs Abertas',inicio:'13/03/2027',horario:'9h',local:'UPA',descricao:'Visita aos animais da UPA, com inscrição.'},
-{evento:'Semana de Vendas',inicio:'05/04/2027',fim:'09/04/2027',local:'EEL-USP',descricao:'Vendas no campus para apoiar os casos.'},
-{evento:'Brechó na Praça',inicio:'24/04/2027',horario:'9h às 14h',local:'Praça Dr. Arnolfo de Azevedo',descricao:'Peças doadas em busca de novo dono.'},
-{evento:'AUmoço',inicio:'22/08/2027',horario:'12h',local:'Local a definir',descricao:'Almoço beneficente com música e bingo.'}];
+let eventos=[],esperandoDatas=!!PLANILHA_DATAS;
 const MESES='Janeiro Fevereiro Março Abril Maio Junho Julho Agosto Setembro Outubro Novembro Dezembro'.split(' ');
 const lerData=s=>{const m=/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(s||'');return m?new Date(+m[3],m[2]-1,+m[1]):null};
 const hoje=new Date(new Date().setHours(0,0,0,0)),fmt=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0');
 let mes,dia=null,lista=[];
 function prepararDatas(){lista=eventos.map(e=>{const a=lerData(e.inicio),b=lerData(e.fim)||a;return{...e,a,b:b<a?a:b}}).filter(e=>e.a).sort((x,y)=>x.a-y.a);
-const d=(lista.find(e=>e.b>=hoje)||{a:hoje}).a;mes=new Date(d.getFullYear(),d.getMonth(),1);dia=null;desenharDatas()}
+const d=(lista.find(e=>e.b>=hoje)||{a:hoje}).a;mes=new Date(d.getFullYear(),d.getMonth(),1);dia=null;$('dica').hidden=!lista.length;desenharDatas()}
 function desenharDatas(){
 const y=mes.getFullYear(),m=mes.getMonth(),n=new Date(y,m+1,0).getDate();$('nomeMes').textContent=MESES[m]+' de '+y;
 let s=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'].map(x=>`<b>${x}</b>`).join('')+'<span></span>'.repeat(mes.getDay());
@@ -256,12 +249,12 @@ const l=dia?lista.filter(e=>e.a<=dia&&e.b>=dia):lista.filter(e=>e.b>=hoje).slice
 $('tituloLista').textContent=dia?`${dia.getDate()} de ${MESES[dia.getMonth()].toLowerCase()}`:'Próximos eventos';
 $('proximos').innerHTML=l.map(e=>{const varios=+e.b!==+e.a,fim=new Date(e.b.getFullYear(),e.b.getMonth(),e.b.getDate()+1);
 const g='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('PATA: '+e.evento)+'&dates='+fmt(e.a)+'/'+fmt(fim)+'&location='+encodeURIComponent(e.local||'')+'&details='+encodeURIComponent([e.horario,e.descricao].filter(Boolean).join('. '));
-return `<li><div class="dia">${e.a.getDate()}<small>${MESES[e.a.getMonth()].slice(0,3).toLowerCase()}</small></div><div><h3>${esc(e.evento)}</h3><p>${[varios?`até ${e.b.getDate()} de ${MESES[e.b.getMonth()].toLowerCase()}`:'',e.horario,e.local].filter(Boolean).map(esc).join(', ')}</p><p>${esc(e.descricao)}</p><a href="${esc(g)}">Salvar no Google Agenda</a></div></li>`}).join('')||'<li style="display:block">Nenhum evento marcado por enquanto. Acompanhe as novidades no Instagram.</li>'}
+return `<li><div class="dia">${e.a.getDate()}<small>${MESES[e.a.getMonth()].slice(0,3).toLowerCase()}</small></div><div><h3>${esc(e.evento)}</h3><p>${[varios?`até ${e.b.getDate()} de ${MESES[e.b.getMonth()].toLowerCase()}`:'',e.horario,e.local].filter(Boolean).map(esc).join(', ')}</p><p>${esc(e.descricao)}</p><a href="${esc(g)}">Salvar no Google Agenda</a></div></li>`}).join('')||`<li style="display:block">${esperandoDatas?'Carregando as datas...':lista.length?'Nenhum evento marcado por enquanto. Acompanhe as novidades no Instagram.':`<h3>Datas em breve</h3><p>Ainda estamos fechando o calendário. Os próximos eventos saem primeiro no nosso <a href="${INSTA}">Instagram</a>.</p>`}</li>`}
 const andar=k=>{mes=new Date(mes.getFullYear(),mes.getMonth()+k,1);dia=null;desenharDatas()};
 $('antes').addEventListener('click',()=>andar(-1));$('depois').addEventListener('click',()=>andar(1));
 $('dias').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=new Date(mes.getFullYear(),mes.getMonth(),+b.dataset.d);dia=dia&&+dia===+d?null:d;desenharDatas();$('dias').querySelector(`[data-d="${b.dataset.d}"]`).focus()});
 prepararDatas();
-if(PLANILHA_DATAS)fetch(PLANILHA_DATAS).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{eventos=lerCSV(t);$('avisoDatas').hidden=true;prepararDatas()}).catch(()=>{eventos=[];$('avisoDatas').textContent='Não foi possível carregar as datas agora.';prepararDatas()});
+if(PLANILHA_DATAS)fetch(PLANILHA_DATAS).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{esperandoDatas=false;eventos=lerCSV(t);$('avisoDatas').hidden=true;prepararDatas()}).catch(()=>{esperandoDatas=false;eventos=[];$('avisoDatas').hidden=false;$('avisoDatas').textContent='Não foi possível carregar as datas agora.';prepararDatas()});
 
 $('listaProjetos').innerHTML=[
 ['AUmoço','Almoço beneficente com música, bingo e brechó. A renda vai para o cuidado dos animais.','prato'],
