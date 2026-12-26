@@ -1,7 +1,4 @@
-// Configuração do site do PATA.
-// Cole entre as aspas o link CSV de cada aba da planilha pública.
-// (No Google Planilhas: Arquivo > Compartilhar > Publicar na Web > escolha a aba > CSV)
-// Com as aspas vazias, o site avisa que a lista está vazia.
+
 
 // Colunas: nome, especie, sexo, idade, porte, situacao, descricao, foto, link, onde_esta, castrado, vacinado, criancas, caes, gatos
 // foto: link do Google Drive (compartilhado com qualquer pessoa com o link) ou fotos/arquivo.jpg
