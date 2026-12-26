@@ -1,0 +1,381 @@
+/* Rodapé e bichos que recebem carinho */
+
+footer {
+  background: var(--marinho);
+  color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 56px;
+  align-items: center;
+  padding-block: 48px !important;
+}
+#rua {
+  padding-bottom: 230px;
+}
+#espia {
+  position: absolute;
+  right: 5vw;
+  top: 0;
+  width: 290px;
+  aspect-ratio: 1177/864;
+  transform: translateY(-74%);
+  z-index: 2;
+}
+:is(#espia, #espia2) img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: auto;
+}
+:is(#espia, #espia2) .janela {
+  position: absolute;
+  inset: -30% 0 26%;
+  overflow: hidden;
+}
+:is(#espia, #espia2) .sobe,
+:is(#espia, #espia2) .rabinho {
+  position: absolute;
+  left: 0;
+  top: auto !important;
+  bottom: -25%;
+  width: 100%;
+}
+:is(#espia, #espia2) .sobe {
+  aspect-ratio: 1177/864;
+  transform-origin: 47% 74%;
+}
+:is(#espia, #espia2) .rabinho {
+  transform-origin: 77% 74%;
+}
+:is(#espia, #espia2) .amassa,
+:is(#espia, #espia2) .folego {
+  position: absolute;
+  inset: 0;
+  display: block;
+  transform-origin: 47% 74% !important;
+}
+:is(#espia, #espia2) > .mao-carinho {
+  left: 22%;
+  width: 52%;
+  margin-top: -9%;
+  scale: -1 1;
+}
+:is(#espia, #espia2) .balao {
+  right: 88%;
+  top: 6%;
+  border-radius: 22px 20px 6px 24px;
+}
+:is(#espia, #espia2) .palpebra,
+:is(#espia, #espia2) .contente,
+:is(#espia, #espia2) .q {
+  opacity: 0;
+}
+:is(#espia, #espia2) .q0 {
+  opacity: 1;
+}
+:is(#espia, #espia2).feliz .contente {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: no-preference) {
+  :is(#espia, #espia2) .sobe,
+  :is(#espia, #espia2) .rabinho {
+    translate: 0 75%;
+  }
+  :is(#espia, #espia2) .pt {
+    opacity: 0;
+  }
+  :is(#espia, #espia2) .balao {
+    opacity: 0;
+    scale: 0.4;
+    transform-origin: 100% 100%;
+  }
+  :is(#espia, #espia2).aqui .sobe {
+    animation: surge 2.6s 0.3s both;
+  }
+  :is(#espia, #espia2).aqui .q0 {
+    animation: q0 2.6s 0.3s step-end both;
+  }
+  :is(#espia, #espia2).aqui .q1 {
+    animation: q1 2.6s 0.3s step-end both;
+  }
+  :is(#espia, #espia2).aqui .pq1 {
+    animation: pq1 2.6s 0.3s step-end both;
+  }
+  :is(#espia, #espia2).aqui .q2 {
+    animation: q2 2.6s 0.3s step-end both;
+  }
+  :is(#espia, #espia2).aqui .q3 {
+    animation: q3 2.6s 0.3s step-end both;
+  }
+  :is(#espia, #espia2).aqui .q4 {
+    animation: q4 2.6s 0.3s step-end both;
+  }
+  :is(#espia, #espia2).aqui .pt {
+    animation: pt 2.6s 0.3s both;
+  }
+  :is(#espia, #espia2).aqui .rabinho {
+    translate: 0 0;
+    transition: translate 0.22s 2s ease-out;
+  }
+  :is(#espia, #espia2) .rabinho {
+    animation: abanico 0.5s ease-in-out infinite alternate;
+  }
+  :is(#espia, #espia2).feliz .rabinho {
+    animation-duration: 0.16s;
+  }
+  :is(#espia, #espia2).aqui .balao {
+    opacity: 1;
+    scale: 1;
+    transition:
+      opacity 0.15s 3.1s,
+      scale 0.3s 3.1s cubic-bezier(0.3, 1.8, 0.6, 1);
+  }
+  :is(#espia, #espia2) .folego {
+    animation: folego 3.2s ease-in-out infinite;
+  }
+  :is(#espia, #espia2).aqui .palpebra {
+    animation: piscadela 4.6s 4.2s infinite;
+  }
+  :is(#espia, #espia2).feliz .palpebra,
+  :is(#espia, #espia2).feliz .folego {
+    animation: none;
+  }
+}
+@keyframes surge {
+  0% {
+    translate: 0 36%;
+    scale: 1;
+  }
+  15.5%,
+  53.7% {
+    translate: 0 0;
+    scale: 1;
+  }
+  63.2% {
+    translate: 0 14%;
+    scale: 1;
+  }
+  64.4% {
+    translate: 0 30%;
+    scale: 0.96 1.06;
+  }
+  69.4% {
+    translate: 0 0;
+    scale: 0.95 1.12;
+  }
+  72.5% {
+    translate: 0 0;
+    scale: 0.95 1.14;
+  }
+  76.6% {
+    translate: 0 0;
+    scale: 1.02 0.97;
+  }
+  79.8% {
+    translate: 0 0;
+    scale: 1.04 0.94;
+  }
+  84.5% {
+    translate: 0 0;
+    scale: 0.98 1.03;
+  }
+  90.3%,
+  100% {
+    translate: 0 0;
+    scale: 1;
+  }
+}
+@keyframes q1 {
+  0% {
+    opacity: 1;
+  }
+  64.4%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes pq1 {
+  0% {
+    opacity: 0;
+  }
+  29.8% {
+    opacity: 1;
+  }
+  34.6% {
+    opacity: 0;
+  }
+  40.5% {
+    opacity: 1;
+  }
+  45.3%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes q2 {
+  0% {
+    opacity: 0;
+  }
+  64.4% {
+    opacity: 1;
+  }
+  75%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes q3 {
+  0% {
+    opacity: 0;
+  }
+  75% {
+    opacity: 1;
+  }
+  88.5%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes q4 {
+  0% {
+    opacity: 0;
+  }
+  88.5% {
+    opacity: 1;
+  }
+  95%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes q0 {
+  0% {
+    opacity: 0;
+  }
+  95%,
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes pt {
+  0%,
+  74.9% {
+    opacity: 0;
+    translate: 0 -9%;
+  }
+  75% {
+    opacity: 1;
+    translate: 0 -9%;
+  }
+  78.2% {
+    opacity: 1;
+    translate: 0 1%;
+  }
+  81.3%,
+  100% {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@keyframes piscadela {
+  0%,
+  4.2%,
+  100% {
+    opacity: 0;
+  }
+  .4%,
+  3.8% {
+    opacity: 1;
+  }
+}
+@keyframes folego {
+  0%,
+  100% {
+    transform: none;
+  }
+  45%,
+  55% {
+    transform: scale(1.012, 1.03);
+  }
+}
+@keyframes abanico {
+  from {
+    rotate: -7deg;
+  }
+  to {
+    rotate: 9deg;
+  }
+}
+#espia2 {
+  --w: clamp(190px, 18vw, 250px);
+  position: absolute;
+  left: 40.5%;
+  width: var(--w);
+  aspect-ratio: 1177/864;
+  top: calc(43px - var(--w) * 0.5437);
+}
+#espia2 .janela {
+  z-index: 2;
+}
+#espia2 .pt {
+  z-index: 4;
+}
+#espia2 .voa {
+  z-index: 6;
+}
+#espia2 .janela,
+#espia2 .pt {
+  filter: drop-shadow(0 0 1px #fff1dc) drop-shadow(0 0 1px #fff1dc) drop-shadow(0 0 1px #fff1dc);
+}
+.pelo.frente {
+  z-index: 3;
+  fill: #fff;
+}
+#paginaEventos + footer {
+  margin: 0;
+}
+footer > img {
+  width: 140px;
+}
+@media (max-width: 760px) {
+  #espia {
+    --e: min(220px, 60vw);
+    width: var(--e);
+    right: 3vw;
+  }
+  #espia .balao {
+    right: 92%;
+    top: auto;
+    bottom: 62%;
+    width: max-content;
+    max-width: min(150px, calc(97vw - var(--e) * 0.92 - 6px));
+    padding: 8px 12px;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.05;
+  }
+  #espia2 {
+    --w: 180px;
+    left: 6px;
+    top: calc(24px - var(--w) * 0.5437);
+  }
+  #inicio {
+    padding-bottom: 92px;
+  }
+  #rua {
+    padding-bottom: 185px;
+  }
+}
+footer div {
+  flex: 1 1 260px;
+}
+footer h2 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+footer a {
+  display: inline-block;
+  padding: 9px 0;
+  font-weight: 700;
+}

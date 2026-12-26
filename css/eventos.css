@@ -1,0 +1,401 @@
+/* Página de eventos, calendário e gatinho que dorme */
+
+.gatinho {
+  position: absolute;
+  right: 8px;
+  bottom: -17px;
+  translate: 0 6.4%;
+  width: min(138px, 38%);
+  aspect-ratio: 180/134;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  z-index: 2;
+  -webkit-tap-highlight-color: transparent;
+}
+.gatinho .soneca {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.gatinho canvas {
+  position: absolute;
+  left: 66.14%;
+  top: 12.63%;
+  width: 64.57%;
+  height: 105.26%;
+  pointer-events: none;
+}
+.gatinho .tapa {
+  position: absolute;
+  left: 82.7%;
+  top: 32.4%;
+  width: 55.6%;
+  aspect-ratio: 1;
+  background: url(../arte/mao-carinho.webp) 0 0/700% 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+.gatinho .bate {
+  position: absolute;
+  left: 101%;
+  top: 2%;
+  width: 30%;
+  rotate: -38deg;
+  overflow: visible;
+  opacity: 0;
+  pointer-events: none;
+}
+.soneca .corpo {
+  transform-origin: 400px 466px;
+  animation: respira 3.6s ease-in-out infinite;
+}
+.soneca .cabeca {
+  transform-origin: 200px 445px;
+  animation: cochila 3.6s 0.2s ease-in-out infinite;
+}
+@keyframes respira {
+  0%,
+  100% {
+    transform: none;
+  }
+  44%,
+  54% {
+    transform: scale(1.018, 1.055);
+  }
+}
+@keyframes cochila {
+  0%,
+  100% {
+    transform: none;
+  }
+  44%,
+  54% {
+    transform: translateY(-5px) rotate(-0.8deg);
+  }
+}
+.soneca .z {
+  transform: translate(calc(110px + var(--i) * 62px), calc(150px - var(--i) * 105px))
+    scale(calc(0.8 + var(--i) * 0.25));
+  animation: zz 10.8s calc(var(--i) * -3.6s) linear infinite;
+}
+.soneca .z image {
+  animation: flutua 2.6s ease-in-out infinite alternate;
+}
+@keyframes zz {
+  0% {
+    opacity: 0;
+    transform: translate(112px, 185px) scale(0.5);
+  }
+  8% {
+    opacity: 1;
+  }
+  38% {
+    opacity: 1;
+  }
+  60%,
+  100% {
+    opacity: 0;
+    transform: translate(236px, -115px) scale(1.5);
+  }
+}
+@keyframes flutua {
+  from {
+    transform: translateX(-18px) rotate(-7deg);
+  }
+  to {
+    transform: translateX(18px) rotate(7deg);
+  }
+}
+@media (max-width: 820px) {
+  .cama {
+    margin-top: 88px;
+  }
+  .gatinho {
+    width: min(122px, 38%);
+    bottom: -15px;
+  }
+}
+#cal {
+  background: #fff;
+  border-radius: 34px 28px 38px 26px/28px 36px 26px 34px;
+  padding: clamp(14px, 2.4vw, 28px);
+}
+#cal .mes {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+#cal .mes h3 {
+  font-size: 27px;
+}
+#cal .mes button {
+  width: 46px;
+  height: 46px;
+  border: 2px solid var(--marinho);
+  border-radius: 50%;
+  background: none;
+  color: inherit;
+  font:
+    700 20px/1 Figtree,
+    sans-serif;
+  cursor: pointer;
+}
+#dias {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  text-align: center;
+}
+#dias b {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--azul);
+  padding: 6px 0;
+}
+#dias > span,
+#dias button {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  font:
+    500 17px Figtree,
+    sans-serif;
+  border-radius: 14px;
+  color: inherit;
+  padding: 0;
+}
+#dias .hoje {
+  box-shadow: inset 0 0 0 2px var(--azul);
+}
+#dias button {
+  position: relative;
+  border: 0;
+  background: var(--rosa);
+  cursor: pointer;
+}
+#dias button svg {
+  width: 82%;
+  height: 82%;
+  transform: rotate(-10deg);
+}
+#dias button i {
+  position: absolute;
+  left: 5px;
+  top: 3px;
+  font:
+    700 14px/1.2 Figtree,
+    sans-serif;
+  background: #fff;
+  border-radius: 8px;
+  padding: 1px 5px;
+}
+#dias button[aria-pressed="true"] {
+  background: var(--marinho);
+}
+#dias .passou {
+  opacity: 0.45;
+}
+@media (max-width: 600px) {
+  #cal .mes h3 {
+    font-size: 21px;
+  }
+  #dias button svg {
+    width: 96%;
+    height: 96%;
+  }
+  #dias button i {
+    left: auto;
+    top: auto;
+    right: -3px;
+    bottom: -4px;
+    font-size: 13px;
+    padding: 0 4px;
+  }
+}
+
+.festa {
+  background: var(--coral);
+  color: #fff;
+  min-height: min(560px, 70vh);
+  display: flex;
+  align-items: center;
+  padding-bottom: 120px !important;
+}
+.festa .fala {
+  width: min(100%, 560px);
+  position: relative;
+  z-index: 1;
+}
+.festa .fala p {
+  font-size: 24px;
+  line-height: 1.45;
+  font-weight: 500;
+  margin-top: 18px;
+}
+.festa .botao {
+  margin-top: 28px;
+  background: var(--marinho);
+}
+.festa .entra {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: min(47vw, 760px);
+  height: auto;
+}
+.cama {
+  position: relative;
+  border-bottom: 2px solid #19355926;
+  padding-bottom: 16px;
+}
+#proximos {
+  list-style: none;
+  margin: 34px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 40px 32px;
+}
+#proximos .bloco {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
+}
+#proximos .bloco img {
+  width: 104px;
+}
+.dia {
+  font:
+    800 62px/0.9 Grandstander,
+    sans-serif;
+  text-align: center;
+  padding-top: 8px;
+}
+.dia small {
+  display: block;
+  font:
+    700 21px/1 Grandstander,
+    sans-serif;
+  margin-top: 4px;
+}
+#proximos h3 {
+  font-size: 25px;
+  margin: 16px 0 4px;
+}
+#proximos .quando {
+  font-weight: 700;
+}
+#proximos a,
+#doDia a {
+  display: inline-block;
+  padding: 9px 0;
+  font-weight: 700;
+  color: var(--azul);
+}
+#proximos .vazio {
+  grid-column: 1/-1;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  background: var(--rosa);
+  border-radius: 34px 28px 38px 26px/28px 36px 26px 34px;
+  padding: clamp(24px, 4vw, 44px);
+}
+#proximos .vazio img {
+  width: 112px;
+  flex: none;
+}
+#proximos .vazio h3 {
+  margin: 0 0 6px;
+  font-size: 28px;
+}
+#proximos .vazio .botao {
+  display: inline-flex;
+  margin-top: 18px;
+  padding: 12px 26px;
+  color: #fff;
+}
+.agenda {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 72px);
+  align-items: center;
+  margin-top: 34px;
+}
+#doDia h3 {
+  font-size: 30px;
+}
+#doDia ul {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+}
+#doDia li {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 20px;
+  padding: 18px 0;
+  border-top: 2px dotted #19355959;
+}
+#doDia .dia {
+  font-size: 46px;
+}
+#doDia .dia small {
+  font-size: 18px;
+}
+#doDia li h4 {
+  font:
+    700 22px/1.2 Grandstander,
+    sans-serif;
+  margin: 0 0 4px;
+}
+#doDia a {
+  color: inherit;
+}
+.tipos {
+  list-style: none;
+  margin: 36px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 30px 36px;
+}
+.tipos img {
+  width: 92px;
+  margin-left: -8px;
+}
+.tipos h3 {
+  margin: 10px 0 4px;
+}
+@media (max-width: 820px) {
+  .festa {
+    display: block;
+    min-height: 0;
+    padding-bottom: min(62vw, 400px) !important;
+  }
+  .festa .entra {
+    width: min(92vw, 600px);
+  }
+  .cama {
+    margin-top: 58px;
+  }
+  .cama h2 {
+    max-width: calc(100% - 136px);
+  }
+  .agenda {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  #proximos .vazio {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+}
